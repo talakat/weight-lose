@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>خسارة الوزن ببساطة — تحميل الكتاب مجاناً</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #0f1c18;
+      --card-bg: #162822;
+      --accent: #38d39f;
+      --accent-hover: #4be3b0;
+      --orange: #f39c12;
+      --orange-hover: #f5ab35;
+      --text-main: #f4f7f6;
+      --text-muted: #b2c4be;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      line-height: 1.7;
+    }
+
+    .container {
+      background: var(--card-bg);
+      border: 1px solid rgba(56, 211, 159, 0.25);
+      border-radius: 20px;
+      max-width: 480px;
+      width: 100%;
+      padding: 34px 24px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(56, 211, 159, 0.14);
+      color: var(--accent);
+      border: 1px solid rgba(56, 211, 159, 0.35);
+      padding: 4px 14px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 1.95rem;
+      font-weight: 800;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      font-size: 1rem;
+      color: var(--text-muted);
+      margin-bottom: 22px;
+    }
+
+    .steps-box {
+      text-align: right;
+      background: rgba(15, 28, 24, 0.65);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 24px;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .steps-box p {
+      margin-bottom: 8px;
+    }
+
+    .steps-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      text-decoration: none;
+      font-family: 'Cairo', sans-serif;
+      font-size: 1.08rem;
+      font-weight: 800;
+      padding: 15px 18px;
+      border-radius: 14px;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s ease, opacity 0.2s ease, background 0.2s ease;
+    }
+
+    .ad-btn {
+      background: var(--orange);
+      color: #131c18;
+      box-shadow: 0 8px 24px rgba(243, 156, 18, 0.25);
+    }
+
+    .ad-btn:hover {
+      background: var(--orange-hover);
+      transform: translateY(-2px);
+    }
+
+    .download-btn {
+      margin-top: 14px;
+      background: var(--accent);
+      color: #0b1f18;
+      box-shadow: 0 8px 24px rgba(56, 211, 159, 0.22);
+    }
+
+    .download-btn:hover:not(:disabled) {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+    }
+
+    .download-btn:disabled {
+      background: #273d36;
+      color: #7d968e;
+      box-shadow: none;
+      cursor: not-allowed;
+      opacity: 0.75;
+    }
+
+    .status-text {
+      margin-top: 14px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      min-height: 22px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <span class="badge">دليل شامل • نسخة PDF مجانية</span>
+    <h1>خسارة الوزن ببساطة</h1>
+    <p class="subtitle">خطط وجبات متكاملة، حساب السعرات، وتمارين منزلية بدون تعقيد أو حرمان</p>
+
+    <div class="steps-box">
+      <p><strong>1.</strong> اضغط على زر فتح الإعلان أولاً لدعم الصفحة مجاناً.</p>
+      <p><strong>2.</strong> سيتفعل زر تحميل الكتاب مباشرة لتنزيل ملف PDF.</p>
+    </div>
+
+    <a
+      href="https://asiafilm.org/4/95157213a866a8a00738b04ef80905f7"
+      target="_blank"
+      rel="noopener noreferrer"
+      id="adBtn"
+      class="btn ad-btn"
+    >
+      🔗 الخطوة 1: فتح الإعلان
+    </a>
+
+    <button id="downloadBtn" class="btn download-btn" disabled>
+      🔒 الخطوة 2: تحميل الكتاب (بانتظار فتح الإعلان)
+    </button>
+
+    <p id="statusText" class="status-text">اضغط على "فتح الإعلان" لتفعيل زر التحميل.</p>
+  </div>
+
+  <script>
+    const adBtn = document.getElementById("adBtn");
+    const downloadBtn = document.getElementById("downloadBtn");
+    const statusText = document.getElementById("statusText");
+
+    adBtn.addEventListener("click", () => {
+      statusText.textContent = "جاري تجهيز زر التحميل...";
+      setTimeout(() => {
+        downloadBtn.disabled = false;
+        downloadBtn.textContent = "⬇️ الخطوة 2: حمّل الكتاب الآن (PDF)";
+        statusText.textContent = "تم تفعيل زر التحميل! اضغط عليه لتنزيل الكتاب.";
+      }, 2500);
+    });
+
+    downloadBtn.addEventListener("click", () => {
+      if (downloadBtn.disabled) return;
+      const link = document.createElement("a");
+      link.href = "weight.pdf";
+      link.download = "weight.pdf";
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+    });
+  </script>
+</body>
+</html>
